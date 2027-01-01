@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://limbyoungheung.github.io/stack-compare/sitemap.xml
